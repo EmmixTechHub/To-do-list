@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    color: white;
+}
+.input {
+    width: 70%;
+    padding: 0.5rem;
+    border: 1px solid white ;
+    border-radius: 8px;
+    background-color: blue;
+}
+.btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: red;
+    color: white;
+    font-weight: 700;
+    border-radius: 7px;
+    
+}
+.list {
+    font-weight: 500;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h3 {
+    color: blue;
+    text-align: center;
+}
