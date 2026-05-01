@@ -26,3 +26,32 @@ h3 {
     color: blue;
     text-align: center;
 }
+.clear {
+    position: relative;
+    left: 250px;
+    background-color: blue;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+}
+.li {
+  background: #111;
+  color: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.button {
+  background: red;
+  font-weight: 700;
+  font-size: 1rem;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-left: 10px;
+  border-radius: 5px;
+}
